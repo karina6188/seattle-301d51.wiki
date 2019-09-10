@@ -1,22 +1,24 @@
-# What is jQuery?
+#jQuery
+
+## What is jQuery?
 jQuery is a JavaScript library that allows you to find elements using CSS selectors.
 jQuery function can be called using this shorthand $().
 jQuery is similar to DOM queries, but syntax is much simpler.
 When using jQuery methods to do something with the elements, firstly create a jQuery object then use member operator to connects jQuery object with jQuery methods together. Each jQuery method has parameter(s) to specify what to do with the jQuery object that has been selected.
 In HTML files, add jQuery script tag before JavaScript file tag before closing </body> tag. The reason why this is put at the bottom of the HTML file before closing </body> tag is because when the browser loads the script it will not affect the rendering of the rest of the page. Whenever possible, consider using alternatives to scripts so the page can load faster.
 
-# Why Use jQuery?
+## Why Use jQuery?
 jQuery selectors are easier to use and require less code than DOM methods. jQuery also can be more accurate about selecting elements.
 jQuery has methods that can be used to perform common tasks easier, such as loop through elements, add/remove elements from DOM tree, handle events…
 Another reason why you should use jQuery is because jQuery is built to automatically handles the inconsistency between browsers, therefore jQuery can be run cross-browsers.
 
-# jQuery Selection and Methods
+## jQuery Selection and Methods
 When selector returns only one element, jQuery object contains only one reference to the element node. When more elements are returned from selector, jQuery object contains an array of all the nodes that are selected.
 jQuery methods can set data of the elements that are selected. If multiple elements are selected, jQuery methods update all of the elements together.
 Multiple jQuery methods can be run for one selection by using dot notation to separate each method. This process is called chaining.
 When a jQuery selection is created, the jQuery object holds references, more specifically - locations, to the elements rather than creating copies of them.
 
-# Lists of Some Common jQuery Methods
+## Lists of Some Common jQuery Methods
 .ready() - checks if the page is ready for your codes to work with. This method checks if the page is finished loading, the function inside the parentheses of the ready() is run.
 
 ### Changing/Updating Content
