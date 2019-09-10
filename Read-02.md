@@ -1,4 +1,4 @@
-#jQuery
+# jQuery
 
 ## What is jQuery?
 jQuery is a JavaScript library that allows you to find elements using CSS selectors.
