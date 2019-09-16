@@ -22,6 +22,8 @@ Inside the package.json file, there is a list under the dependencies field that 
 
 **Npm is used to install and Node.js is to run various build tools for JavaScript.**
 
+### Node.js on Server
 Node.js lets you run JavaScript on server. It allows a more efficient way to process requests in an asynchronous behavior to process more connections at a time. When the server is processing a request and encounters a blocking I/O operation, it will register a callback before continuing to process the next event. Once the i/o operation has finished, the server goes back and execute the callback and continue to work on the original request. Node.js uses the libuv library to implement the asynchronous behavior.
 
-Some of the most valuable advantages of Node.js are it's speed, scalability, the fact that the codes are sharable between the server and the client, and it speaks JSON. JSON is the data exchange format on the Web. When using Node, data can flow between layers without the need to be reformatted. You can have one syntax from browser to server to database.
+### Node.js Advantages
+Some of the most valuable advantages of Node.js are it's speed, scalability, the fact that the codes are shareable between the server and the client, and it speaks JSON. JSON is the data exchange format on the Web. When using Node, data can flow between layers without the need to be reformatted. You can have one syntax from browser to server to database.
