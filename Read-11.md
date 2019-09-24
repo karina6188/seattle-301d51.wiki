@@ -10,7 +10,7 @@
 6) set up app.listen PORT
 
 ### Render Data to HTML
-Set up server.js to write codes that you want to render to front end, then at front end html file, create html tags to park your rendering using ejs **<%  %>**. If you are to display data, use** <%=  %>**.
+Set up server.js to write codes that you want to render to front end, then at front end html file, create html tags to park your rendering using ejs **<%  %>**. If you are to display data, use **<%=  %>** .
 
 
 # EJS Tutorial
