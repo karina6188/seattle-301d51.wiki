@@ -1,0 +1,7 @@
+## Silicon Valley’s gender gap is the result of computer-game marketing 20 years ago
+According to The Bureau of Labor Statistics, employment of computer and information-technology occupations will grow by 12% between 2014 and 2024, faster than the average for any other occupation. However, women will not have the same access to the opportunities presented by this industry. In 2016, the percentage of female employees in tech industry is only about 18%.
+
+The gap between male and female in tech industry can be traced back to so many factors including marketing strategies on computer-related products to boys, social bias between genders on learning computer programming, and male-dominant tech environment that can also create obstacles for women to enter into the field. The research revealed that women often feel isolated due to a lack of female role models and the sense of being excluded from “buddy networks” among men.
+
+## Why diversity matters to your tech company
+When I think about brainstorming, it is an activity that the more people participates in the better ideas are generated. The reason is because diversity brings more perspectives and more creativities together due to diverse background of people. This also leads to better performance of a diverse team or company. When a team or company is diverse, they can better serve a diverse user base. After all, accepting and including people with different background and perspectives is a right thing to do.
